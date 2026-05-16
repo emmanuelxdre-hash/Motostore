@@ -1,0 +1,731 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MotoStore</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <nav class="navbar navbar-expand-lg">
+
+            <div class="container">
+
+                <a class="navbar-brand fw-bold fs-3" href="#">
+                    MS MotoStore
+                </a>
+
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+
+                    <ul class="navbar-nav ms-auto align-items-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Inicio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#catalogo">catalogos</a>
+                        </li>
+
+                        <li class="nav-item">
+                        <a class="nav-link" href="#ofertas">Ofertas</a>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="container hero-content text-center text-white">
+
+            <div class="hero-logo mb-4">
+                <span class="logo-mark">MS</span>
+                <span class="logo-text">MotoStore</span>
+            </div>
+
+            <h1 class="display-3 fw-bold">
+                Encuentra la moto de tus sueños
+            </h1>
+
+            <p class="lead mt-3">
+                Deportivas, urbanas, naked y superbikes
+            </p>
+
+            <a href="#catalogo" class="btn btn-catalogos btn-lg mt-4">
+                Ver catálogos
+                <span class="btn-arrow">→</span>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- MOTOS -->
+
+    <section id="catalogo" class="catalogo-section container py-5">
+
+        <h2 class="section-title text-white fw-bold mb-5">
+            Catalogos de Motos
+        </h2>
+
+        <div id="motosCarousel" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+
+                    <div class="row g-4">
+
+                        <!-- MOTO 1 -->
+
+                        <div class="col-md-6">
+
+                            <div class="card card-moto shadow-lg">
+
+                                <img src="./imagenes/motos5.jpg"
+                                     class="card-img-top"
+                                     alt="Yamaha R6">
+
+                                <div class="card-body">
+
+                                    <span class="badge bg-danger mb-2">
+                                        Deportiva
+                                    </span>
+
+                                    <h5 class="card-title">
+                                        Yamaha R6
+                                    </h5>
+
+                                    <p class="card-text">
+                                        Moto deportiva de alta velocidad y gran potencia.
+                                    </p>
+
+                                    <h4 class="text-primary">
+                                        $45.000.000
+                                    </h4>
+
+                                    <button class="btn btn-dark w-100 comprar-btn">
+                                        Comprar
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- MOTO 2 -->
+
+                        <div class="col-md-6">
+
+                            <div class="card card-moto shadow-lg">
+
+                                <img src="./imagenes/motos2.avif"
+                                     class="card-img-top"
+                                     alt="Pulsar NS200">
+
+                                <div class="card-body">
+
+                                    <span class="badge bg-warning text-dark mb-2">
+                                        Urbana
+                                    </span>
+
+                                    <h5 class="card-title">
+                                        Pulsar NS200
+                                    </h5>
+
+                                    <p class="card-text">
+                                        Ideal para ciudad y carretera.
+                                    </p>
+
+                                    <h4 class="text-primary">
+                                        $14.000.000
+                                    </h4>
+
+                                    <button class="btn btn-dark w-100 comprar-btn">
+                                        Comprar
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="carousel-item">
+
+                    <div class="row g-4">
+
+                        <!-- MOTO 3 -->
+
+                        <div class="col-md-6">
+
+                            <div class="card card-moto shadow-lg">
+
+                                <img src="./imagenes/motos4.jpg"
+                                     class="card-img-top"
+                                     alt="KTM Duke 390">
+
+                                <div class="card-body">
+
+                                    <span class="badge bg-success mb-2">
+                                        Naked
+                                    </span>
+
+                                    <h5 class="card-title">
+                                        KTM Duke 390
+                                    </h5>
+
+                                    <p class="card-text">
+                                        Diseño agresivo y excelente aceleración.
+                                    </p>
+
+                                    <h4 class="text-primary">
+                                        $28.000.000
+                                    </h4>
+
+                                    <button class="btn btn-dark w-100 comprar-btn">
+                                        Comprar
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- MOTO 4 -->
+
+                        <div class="col-md-6">
+
+                            <div class="card card-moto shadow-lg">
+
+                                <img src="./imagenes/motos3.jpg"
+                                     class="card-img-top"
+                                     alt="BMW S1000RR">
+
+                                <div class="card-body">
+
+                                    <span class="badge bg-primary mb-2">
+                                        Superbike
+                                    </span>
+
+                                    <h5 class="card-title">
+                                        BMW S1000RR
+                                    </h5>
+
+                                    <p class="card-text">
+                                        Una de las motos más rápidas del mundo.
+                                    </p>
+
+                                    <h4 class="text-primary">
+                                        $98.000.000
+                                    </h4>
+
+                                    <button class="btn btn-dark w-100 comprar-btn">
+                                        Comprar
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="carousel-item">
+
+                    <div class="row g-4">
+
+                        <!-- MOTO 5 -->
+
+                        <div class="col-md-6">
+
+                            <div class="card card-moto shadow-lg">
+
+                                <img src="./imagenes/motos1.jpg"
+                                     class="card-img-top"
+                                     alt="Yamaha R6">
+
+                                <div class="card-body">
+
+                                    <span class="badge bg-danger mb-2">
+                                        Racing
+                                    </span>
+
+                                    <h5 class="card-title">
+                                        Kawasaki Ninja ZX6R
+                                    </h5>
+
+                                    <p class="card-text">
+                                        Excelente rendimiento y diseño aerodinámico.
+                                    </p>
+
+                                    <h4 class="text-primary">
+                                        $58.000.000
+                                    </h4>
+
+                                    <button class="btn btn-dark w-100 comprar-btn">
+                                        Comprar
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- MOTO 6 -->
+
+                        <div class="col-md-6">
+
+                            <div class="card card-moto shadow-lg">
+
+                                <img src="./imagenes/motos6.webp"
+                                     class="card-img-top"
+                                     alt="Honda CBR650R">
+
+                                <div class="card-body">
+
+                                    <span class="badge bg-info mb-2">
+                                        Sport
+                                    </span>
+
+                                    <h5 class="card-title">
+                                        Honda CBR650R
+                                    </h5>
+
+                                    <p class="card-text">
+                                        Potencia, comodidad y diseño moderno.
+                                    </p>
+
+                                    <h4 class="text-primary">
+                                        $49.000.000
+                                    </h4>
+
+                                    <button class="btn btn-dark w-100 comprar-btn">
+                                        Comprar
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="carousel-item">
+
+                    <div class="row g-4">
+
+                        <!-- CRYPTON -->
+
+                        <div class="col-md-6">
+
+                            <div class="card card-moto shadow-lg">
+
+                                <img src="./imagenes/motos7.jpg"
+                                     class="card-img-top"
+                                     alt="Crypton">
+
+                                <div class="card-body">
+
+                                    <span class="badge bg-secondary mb-2">
+                                        Urbana
+                                    </span>
+
+                                    <h5 class="card-title">
+                                        Crypton 125
+                                    </h5>
+
+                                    <p class="card-text">
+                                        Moto urbana confiable y económica.
+                                    </p>
+
+                                    <h4 class="text-primary">
+                                        $5.000.000
+                                    </h4>
+
+                                    <button class="btn btn-dark w-100 comprar-btn">
+                                        Comprar
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- FREEWIND -->
+
+                        <div class="col-md-6">
+
+                            <div class="card card-moto shadow-lg">
+
+                                <img src="./imagenes/motos8.jpg"
+                                     class="card-img-top"
+                                     alt="Freewind 650">
+
+                                <div class="card-body">
+
+                                    <span class="badge bg-info mb-2">
+                                        Deportiva
+                                    </span>
+
+                                    <h5 class="card-title">
+                                        Freewind
+                                    </h5>
+
+                                    <p class="card-text">
+                                        Moto deportiva ligera y Ã¡gil.
+                                    </p>
+
+                                    <h4 class="text-primary">
+                                        $12.000.000
+                                    </h4>
+
+                                    <button class="btn btn-dark w-100 comprar-btn">
+                                        Comprar
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#motosCarousel" data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+
+                <span class="visually-hidden">Previous</span>
+
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#motosCarousel" data-bs-slide="next">
+
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+
+                <span class="visually-hidden">Next</span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- OFERTAS -->
+
+    <section id="ofertas" class="catalogo-section container py-5">
+
+        <div class="ofertas-banner mb-4 mx-auto text-center px-4 py-3 rounded-4">
+            <span class="badge bg-warning text-dark mb-2">Oferta Flash</span>
+            <p class="mb-0 fs-5 text-white">
+                3 motos seleccionadas con descuento inmediato de $500.000. ¡Solo por tiempo limitado!
+            </p>
+        </div>
+
+        <h2 class="section-title text-white fw-bold mb-5">
+            Ofertas Especiales
+        </h2>
+
+        <p class="text-center text-white-50 mb-5">
+            Descubre nuestras ofertas especiales en motos seleccionadas, con descuento exclusivo por tiempo limitado.
+        </p>
+
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-md-4">
+                <div class="card card-moto shadow-lg">
+                    <img src="./imagenes/motos5.jpg" class="card-img-top" alt="Yamaha R6">
+                    <div class="card-body">
+                        <span class="badge bg-danger mb-2">Oferta</span>
+                        <h5 class="card-title">Yamaha R6</h5>
+                        <p class="card-text">Deportiva potente con manejo preciso y diseño agresivo.</p>
+                        <h4 class="text-primary">$44.500.000</h4>
+                        <p class="text-white-50 small"><del>$45.000.000</del> (-500.000)</p>
+                        <button class="btn btn-oferta w-100 comprar-btn">Comprar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card card-moto shadow-lg">
+                    <img src="./imagenes/motos3.jpg" class="card-img-top" alt="BMW S1000RR">
+                    <div class="card-body">
+                        <span class="badge bg-danger mb-2">Oferta</span>
+                        <h5 class="card-title">BMW S1000RR</h5>
+                        <p class="card-text">Superbike de alto rendimiento diseñada para velocidad y control.</p>
+                        <h4 class="text-primary">$97.500.000</h4>
+                        <p class="text-white-50 small"><del>$98.000.000</del> (-500.000)</p>
+                        <button class="btn btn-oferta w-100 comprar-btn">Comprar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card card-moto shadow-lg">
+                    <img src="./imagenes/motos8.jpg" class="card-img-top" alt="Freewind 650">
+                    <div class="card-body">
+                        <span class="badge bg-danger mb-2">Oferta</span>
+                        <h5 class="card-title">Freewind 650</h5>
+                        <p class="card-text">Moto deportiva ligera y ágil, ideal para rutas y ciudad.</p>
+                        <h4 class="text-primary">$11.500.000</h4>
+                        <p class="text-white-50 small"><del>$12.000.000</del> (-500.000)</p>
+                        <button class="btn btn-oferta w-100 comprar-btn">Comprar</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HISTORIA -->
+
+    <section id="historia" class="catalogo-section container py-5">
+
+        <h2 class="section-title text-white fw-bold mb-4">
+            Historia
+        </h2>
+
+        <div class="historia-intro bg-white-10 rounded-4 p-4 mb-5">
+            <h3 class="text-electric mb-3">Historia de MotoStore: Forjando el Camino</h3>
+            <p>
+                MotoStore nació de la pasión pura por las dos ruedas y la adrenalina. Fundada por un grupo de entusiastas del motociclismo y expertos en ingeniería, la empresa comenzó no solo como un lugar para comprar vehículos, sino como un punto de encuentro para quienes ven en una moto un estilo de vida, libertad y superación.
+            </p>
+            <p>
+                Desde nuestros inicios, entendimos que el mercado de motocicletas necesitaba evolucionar. Nos propusimos romper con los concesionarios tradicionales y aburridos para crear una experiencia digital y física vibrante, donde las superbikes, las naked urbanas y las motos deportivas tuvieran un espacio tecnológico a su altura. Hoy, nos hemos consolidado como el concesionario digital de referencia para la nueva generación de moteros, conectando a pilotos con las máquinas de sus sueños a través de una interfaz moderna, transparente y eficiente.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6">
+                <div class="card historia-card shadow-lg p-4 h-100">
+                    <h4 class="fw-bold mb-3">Misión</h4>
+                    <p>
+                        "Nuestra misión es acelerar la emoción de nuestros clientes conectándolos con la motocicleta perfecta para su estilo de vida. Ofrecemos un catálogo curado de alta calidad, respaldado por una experiencia de compra digital intuitiva, asesoría experta y un servicio postventa de primer nivel, garantizando que cada viaje comience con la máxima confianza y seguridad."
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card historia-card shadow-lg p-4 h-100">
+                    <h4 class="fw-bold mb-3">Visión</h4>
+                    <p>
+                        "Para el año 2030, MotoStore será el ecosistema y concesionario de motocicletas líder en el mercado digital y presencial, reconocido por revolucionar la experiencia de compra mediante innovación tecnológica. Aspiramos a ser la comunidad global de referencia para los apasionados de las dos ruedas, expandiendo nuestras fronteras y promoviendo una cultura de conducción inteligente, deportiva y vanguardista."
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+
+    <section id="contacto" class="contact-section py-5">
+
+        <div class="container">
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-6 mb-4">
+
+                    <div class="card shadow-lg border-0 p-4">
+
+                        <h2 class="text-center mb-4">
+                            contactanos
+                        </h2>
+
+                        <form id="contactForm">
+
+                            <div class="mb-3">
+
+                                <label class="form-label" for="nombre">
+                                    Nombre
+                                </label>
+
+                                <input id="nombre" type="text"
+                                       class="form-control"
+                                       required>
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label class="form-label" for="correo">
+                                    Correo
+                                </label>
+
+                                <input id="correo" type="email"
+                                       class="form-control"
+                                       required>
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label class="form-label" for="mensaje">
+                                    Mensaje
+                                </label>
+
+                                <textarea id="mensaje" class="form-control"
+                                          rows="4" required></textarea>
+
+                            </div>
+
+                            <button type="submit" class="btn btn-primary w-100">
+                                Enviar
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <div class="card shadow-lg border-0 p-4 h-100">
+
+                        <h2 class="text-center mb-4">
+                            Ubicación
+                        </h2>
+
+                        <p class="mb-3 text-center">
+                            Cra. 43C #10-89
+                        </p>
+
+                        <div class="ratio ratio-16x9 mb-3">
+                            <iframe
+                                src="https://www.google.com/maps?q=Cra.+43C+%2310-89&output=embed"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+
+                        <div class="text-center">
+                            <a href="https://www.google.com/maps/search/?api=1&query=Cra.+43C+%2310-89"
+                               target="_blank"
+                               class="btn btn-outline-primary">
+                                Abrir en Google Maps
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="bg-dark text-white text-center py-3">
+
+        <p class="m-0">
+            Â© 2026 MotoStore - Todos los derechos reservados
+        </p>
+
+    </footer>
+
+    <!-- Bootstrap -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JS -->
+
+    <script src="script.js"></script>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const nombre = document.getElementById('nombre').value.trim();
+            const correo = document.getElementById('correo').value.trim();
+            const mensaje = document.getElementById('mensaje').value.trim();
+
+            if (!nombre || !correo || !mensaje) {
+                alert('Por favor completa todos los campos antes de enviar.');
+                return;
+            }
+
+            const subject = encodeURIComponent('Contacto desde MotoStore: ' + nombre);
+            const body = encodeURIComponent(
+                'Nombre: ' + nombre + '\n' +
+                'Correo: ' + correo + '\n\n' +
+                mensaje
+            );
+
+            const mailto = 'mailto:contacto@motostore.com'
+                + '?subject=' + subject
+                + '&body=' + body;
+
+            window.location.href = mailto;
+            document.getElementById('contactForm').reset();
+        });
+    </script>
+
+</body>
+
+</html>
